@@ -1,0 +1,660 @@
+:root{
+    --space:20px;
+    --space2:50px;
+    --sizeh2:30px;
+    --sizeh4:24px;
+    --sizeh5:22px;
+    --sizeh6:20px;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "hind vadodara",sans-serif;
+    font-size: 18px;
+    color: white;
+    max-width: 1920px;
+    background-color: black;
+}
+
+header{
+    background-color: black;
+
+}
+
+header nav ul{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: var(--space);
+}
+
+header nav ul li a{
+    text-decoration: none;
+    color: white;
+    padding: var(--space);
+}
+
+header nav ul li a:hover{
+    color: #BA1F18;
+    text-decoration: underline;
+}
+
+header nav ul li a img {
+    width: 100px;
+    min-height: auto;
+}
+
+.hero-section {
+    max-width: 100%;
+    height: 800px;
+    background-image:url(/immagini/teatro\ palco\ 9.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.hero-section img {
+    max-width: 500px;
+    height: auto;
+    margin-left: 500px;
+}
+
+.prox {
+    display: flex;
+    justify-content: space-evenly;
+    margin: var(--space2) 0;
+}
+
+.card {
+    max-width: 450px;
+    min-height: 600px; ;
+    background-color: #BA1F18;
+}
+
+.card img {
+    width: 90%;
+    height: auto;
+    object-fit:fill;
+    margin: var(--space);
+}
+
+.testo {
+    max-width: 90%;
+    padding: var(--space);
+}
+
+.testo h3 {
+    margin-bottom: var(--space);
+    font-size: var(--sizeh6);
+    font-weight:bold;
+}
+
+.testo h4 {
+    margin-bottom: var(--space);
+    font-size: var(--sizeh4);
+}
+
+.disclaimer {
+    font-size: 12px;
+   margin:  var(--space);
+}
+
+.scopri {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.scopri-t {
+    max-width: 50%;
+    min-height: auto;
+}
+
+.scopri-t h4 {
+    font-size: var(--sizeh4);
+}
+
+.scopri-t p {
+    margin: 70px 0;
+}
+
+.scopri-t a {
+    width: 170px;
+    min-height: auto;
+    padding: var(--space);
+    text-align: center;
+    display: block;
+    background-color: #E3C675;
+    font-size: 16px;
+    text-decoration: none;
+    color: black;
+}
+
+.scopri-t a:hover {
+
+    text-decoration: underline;
+    color: #BA1F18;
+}
+
+.scopri img {
+    width: 30%;
+    min-height: auto;
+}
+
+.txt{
+    max-width: 40%;
+    margin: 90px;
+}
+
+.txt h5{
+   font-size: var(--sizeh5);
+    margin-bottom: var(--space2);
+}
+
+.txt h2{
+    font-size: var(--sizeh2);
+    margin-bottom: var(--space2);
+}
+
+.input-box {
+    margin-right: 90px;
+}
+
+.newsletter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-box {
+    display: flex;
+}
+
+.input-box a {
+    max-width: 100px;
+    min-height: auto;
+    padding: var(--space);
+    background-color: #E3C675;
+    display: block;
+    font-size: 16px;
+    text-decoration: none;
+    color: black;
+    text-align: center;
+}
+
+.input-box a:hover {
+    text-decoration: underline;
+    color: #BA1F18;
+}
+
+.input-box input {
+    padding: var(--space);
+    width: 300px;
+}
+
+footer{
+    background-color:#BA1F18;
+}
+
+footer nav ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: left;
+    padding: var(--space);
+}
+
+footer nav ul li a{
+    text-decoration: none;
+    color: white;
+    padding: var(--space);
+}
+
+footer nav ul li a:hover{
+    color: black;
+    text-decoration: underline;
+}
+
+footer nav ul li a img {
+    width: 100px;
+    min-height: auto;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space);
+}
+
+.dark-footer{
+    background-color:black;
+}
+
+.dark-footer nav ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: left;
+    padding: var(--space);
+}
+
+.dark-footer nav ul li a{
+    text-decoration: none;
+    color: white;
+    padding: var(--space);
+}
+
+.dark-footer nav ul li a:hover{
+    color: #BA1F18;
+    text-decoration: underline;
+}
+
+.dark-footer nav ul li a img {
+    width: 100px;
+    min-height: auto;
+}
+
+.dark-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--space);
+}
+
+.hero-stagione {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-stagione img {
+    max-width: 50%;
+    height: 700px;
+    object-fit: cover;
+    align-self: flex-start;
+}
+
+.navigazione nav{
+    background-color: #BA1F18;
+}
+
+.navigazione nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: var(--space2);
+}
+
+.navigazione nav ul li a{
+    text-decoration: none;
+    color: white;
+    padding: var(--space2);
+}
+
+.navigazione nav ul li a:hover{
+    color: black;
+    text-decoration: underline;
+}
+
+.navigazione nav ul li a:focus {
+    color: black;
+    text-decoration: underline;
+}
+
+#commedie, #lirica, #concerti {
+    font-size: var(--sizeh4);
+    padding: var(--space2);
+}
+
+.spett {
+    background-color: #BA1F18;
+    padding: 100px 0;
+}
+
+.spett a {
+    max-width: 220px;
+    min-height: auto;
+    margin-left: 650px;
+    padding: var(--space);
+    display: block;
+    background-color: black;
+    font-size: 16px;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+}
+
+.spett a:hover {
+    text-decoration: underline;
+    color: #BA1F18;
+}
+
+.card-c {
+   max-width: 90%;
+    height: 593px;
+    margin: var(--space2);
+    display: flex;
+}
+
+.card-c img {
+    max-width: 400px;
+    height: 480px;
+    object-fit: cover;
+    
+}
+
+.tst {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap:var(--space);
+    padding: var(--space2);
+}
+
+.tst h4 {
+    font-size: var(--sizeh4);
+    color: #E3C675;
+    margin-bottom: var(--space2);
+}
+
+.tst h5 {
+    font-size: var(--sizeh5);
+    margin-bottom: var(--space);
+}
+
+.tst a {
+    max-width: 130px;
+    min-height: auto;
+    align-self: flex-end;
+    padding: var(--space);
+    display: block;
+    background-color: #E3C675;
+    font-size: 16px;
+    text-decoration: none;
+    color: black;
+}
+
+.tst a:hover {
+    text-decoration: underline;
+    color: #BA1F18;
+}
+
+.storia {
+    max-width: 70%;
+    margin: 170px;
+}
+
+.storia p {
+    margin-bottom:var(--space) ;
+}
+
+.hero-contatti {
+    max-width: 100%;
+    height: 800px;
+}
+
+.hero-contatti {
+    max-width: 100%;
+    height: 450px;
+    background-image: url(/immagini/teatro\ 9.jpg);
+    background-size: cover;
+    background-position: center;
+    object-fit: fill;
+}
+
+.t {
+    margin: var(--space2);
+}
+
+.t h2{
+    margin-bottom: var(--space);
+}
+
+.tab {
+    max-width: 70%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin: var(--space2) ;
+}
+
+.info {
+    max-width: 70%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.info img {
+    max-width: 50px;
+    min-height: 50px;
+    object-fit: cover;
+    align-items: center;
+    margin: var(--space);
+}
+
+
+.hero h2{
+    font-size: var(--sizeh2);
+    margin: var(--space) var(--space2);
+}
+
+.hero h3 {
+    font-size: var(--sizeh4);
+    color: #BA1F18;
+    margin: var(--space) var(--space2);
+}
+
+.hero img{
+     width:100%; 
+     height: 600px;
+     object-fit: cover;
+}
+
+#marchese {
+    object-position: 0 -500px ;
+}
+
+.info-spettacolo{
+    display: flex;
+    justify-content: space-between;
+}
+.info-spettacolo p{
+    max-width: 35%;
+    margin-top: 200px;
+    margin-bottom: 200px;
+    margin-right:150px
+}
+
+.informazioni{
+    max-width: 50%;
+}
+
+.informazioni h6{
+    font-size: 18px;
+    margin: var(--space2);
+}
+
+.informazioni p{
+    margin: var(--space2);
+}
+
+.botteghino{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    margin-bottom: 200px;
+}
+
+.botteghino p {
+    margin-right: 400px;
+}
+
+.info-b{
+    max-width: 50%;
+    margin-left: var(--space2);
+}
+
+.info-b h4{
+    font-size: var(--sizeh4);
+    margin-bottom: var(--space);
+}
+
+@media screen and (max-width:480px){
+
+    :root{
+    --space:10px;
+    --space2:25px;
+    --sizeh2:18px;
+    --sizeh4:16px;
+    --sizeh5:14px;
+    --sizeh6:14px;
+
+    }
+
+    body{
+        max-width: 480px;
+        font-size: 12px;
+    }
+
+    .hero-section {
+    background-position: center;
+
+   }
+
+    .hero-section img {
+      max-width: 200px;
+      height: auto;
+      margin-left: 150px;
+    }
+    
+   .prox {
+     display: flex;
+     flex-direction: column;
+     justify-content: space-evenly;
+     margin: var(--space2) ;
+    }
+
+   .card {
+     max-width: 400px;
+     height: 150px; 
+     display: flex;
+     background-color: #BA1F18;
+    }
+
+
+  .card img {
+     width: 30%;
+     height: 100px;
+     object-fit:cover;
+     margin: var(--space);
+    }
+
+    .testo {
+    max-width: 90%;
+    height: 80px;
+    padding: var(--space);
+   }
+
+  .testo h3 {
+     margin-bottom: var(--space);
+     font-size: var(--sizeh6);
+     font-weight:bold;
+   }
+
+ .testo h4 {
+      margin-bottom: var(--space);
+     font-size: var(--sizeh4);
+  }  
+
+ .txt{
+     max-width: 70%;
+     margin: var(--space2);
+  }
+
+ .txt h5{
+     margin-bottom: var(--space2);
+  }
+
+  .txt h2{
+     margin-bottom: var(--space2);
+  }
+
+  .input-box {
+     max-width: 30%;
+     height: auto;
+     margin: var(--space2);
+  }
+
+  .newsletter {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin:var(--space2) 0;
+   }
+
+  .card-c {
+   max-width: 90%;
+    height: 400px;
+    margin: var(--space2);
+    display: flex;
+  }
+
+ .card-c img {
+    max-width: 150px;
+    height: 100px;
+    object-fit: cover;
+    
+  }
+
+  .spett a {
+    max-width: 150px;
+    min-height: auto;
+    margin-left: 180px;
+    font-size: var(--sizeh5);
+ }
+
+  .tst {
+    max-width: 60%;
+ }
+ 
+ .storia {
+    max-width: 80%;
+    margin: 100px;
+ }
+
+ .info-spettacolo p{
+    max-width: 35%;
+    margin-top: 200px;
+    margin-bottom: 200px;
+    margin-right:100px
+}
+
+.informazioni{
+    max-width: 90%;
+}
+
+.botteghino p {
+    margin-right: var(--space2);
+}
+
+.info-b{
+    max-width: 70%;
+    margin-left: var(--space);
+}
+
+
+}
